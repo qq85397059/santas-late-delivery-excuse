@@ -7,8 +7,8 @@ otherwise to ./entry.txt, and prints it.
 import os
 
 LINE = (
-    "Sorry I'm late — your cat was sitting in the chimney like a "
-    "bouncer, and she does not accept bribes. I tried."
+    "Sorry I'm late. Your note said 'Santa, we need to talk,' so I've "
+    "spent an hour circling your roof working up the nerve."
 )
 
 
